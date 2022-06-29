@@ -18,7 +18,7 @@ Fetches all years present in both annex readers.
 
 ## ```get_gas_df()``` 
 Fetches all gases present in both annex readers.
-<br>*Usage:*
+<br><sub>*Usage:*
 <br>*Developer Notes:*
 <br><sub> Returns Pandas dataframe containing all gases from the API.
 <br>
