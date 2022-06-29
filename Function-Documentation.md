@@ -1,29 +1,33 @@
-```get_unit_df()``` Fetches all units present in both annex readers.
+## ```get_unit_df()``` 
+Fetches all units present in both annex readers.
 <br><sub> Returns Pandas dataframe containing all units from the API.
 <br>
 <br>
 
-```get_class_df()``` Fetches all classifications present in both annex readers.
+## ```get_class_df()``` 
+Fetches all classifications present in both annex readers.
 <br><sub> Returns Pandas dataframe containing all classifications from the API.
 <br>
 <br>
 
-```get_year_df()``` Fetches all years present in both annex readers.
+## ```get_year_df()``` 
+Fetches all years present in both annex readers.
 <br><sub> Returns Pandas dataframe containing all years from the API.
 <br>
 <br>
 
-```get_gas_df()``` Fetches all gases present in both annex readers.
+## ```get_gas_df()``` 
+Fetches all gases present in both annex readers.
 <br><sub> Returns Pandas dataframe containing all gases from the API.
 <br>
 <br>
 
-```get_annex_df()```
+## ```get_annex_df()```
 <br><sub> 
 <br>
 <br>
 
-```get_party_df()```
+## ```get_party_df()```
 <br><sub> 
 <br>
 <br>
