@@ -47,10 +47,7 @@ Fetches measurements from annex and non-annex list from the API.
 <br>
 
 To be included:
-    # measure_type_df = get_measure_type_df()
-    # measure_type_df.to_csv('./all_measures_types.csv')
-    # measure_df = get_measure_df(measure_type_df)
     category_df, annex_cutoff = get_category_df()
-    print(category_df)
+
     # query_df = get_query_df(category_df, annex_cutoff)
     #
