@@ -23,12 +23,26 @@ Fetches all gases present in both annex readers.
 <br>
 
 ## ```get_annex_df()```
-<br><sub> 
+Fetches annex and non-annex identification from the API. <br>'1' represents *annex* countries (**developed** countries as identified by the UN). <br>'0' represents *non-annex* countries (**developing** countries as identified by the UN). 
+<br><sub> Returns Pandas dataframe containing annex and non-annex identification from the API.
 <br>
 <br>
 
 ## ```get_party_df()```
-<br><sub> 
+Fetches countries from annex and non-annex list from the API.
+<br><sub> Returns Pandas dataframe containing countries from annex and non-annex lists in the API.
+<br>
+<br>
+
+## ```get_measure_type_df()```
+Fetches measurement types from annex and non-annex list from the API.
+<br><sub> Returns Pandas dataframe containing measurement types from annex and non-annex lists in the API.
+<br>
+<br>
+
+## ```get_measure_df()```
+Fetches measurements from annex and non-annex list from the API.
+<br><sub> Returns Pandas dataframe containing measurements from annex and non-annex lists in the API.
 <br>
 <br>
 
