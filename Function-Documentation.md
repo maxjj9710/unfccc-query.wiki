@@ -36,18 +36,24 @@ Fetches countries from annex and non-annex list from the API.
 
 ## ```get_measure_type_df()```
 Fetches measurement types from annex and non-annex list from the API.
-<br><sub> Returns Pandas dataframe containing measurement types from annex and non-annex lists in the API.
+<br><sub> Returns Pandas dataframe containing all measurement types in the API.
 <br>
 <br>
 
 ## ```get_measure_df()```
 Fetches measurements from annex and non-annex list from the API.
-<br><sub> Returns Pandas dataframe containing measurements from annex and non-annex lists in the API.
+<br><sub> Returns Pandas dataframe containing all measurements in the API.
 <br>
 <br>
 
-To be included:
-    category_df, annex_cutoff = get_category_df()
+## ```get_category_df()```
+Fetches categories from annex and non-annex list from the API.
+<br><sub> Returns Pandas dataframe containing all categories in the API.
+<br>
+<br>
 
-    # query_df = get_query_df(category_df, annex_cutoff)
-    #
+## ```get_query_df(category_df, annex_cutoff)```
+Fetches all matching queries from annex and non-annex list from the API.
+<br><sub> Returns Pandas dataframe containing all possible flexible queries through the API.
+<br>
+<br>
