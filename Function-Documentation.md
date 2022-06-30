@@ -42,7 +42,7 @@ Fetches measurement types from annex and non-annex list from the API.
 <br>
 <br>
 
-## ```get_measure_df(measurement_type_df)```
+## ```get_measure_df(mt_df)```
 Fetches measurements from annex and non-annex list from the API.
 <br><sub> Returns Pandas dataframe containing all measurements in the API.
 <br>
