@@ -39,14 +39,14 @@
 
 
 ## ```get_measure_type_df()```
-### Fetches measurement types from both annnex readers' `measure_tree`.
+### Fetches measurement types from both annex readers' `measure_tree`.
 
 <br> **Note:** `measure_tree` is a treelib object with a randomly generated root each time `unfccc_di_api.UNFCCCSingleCategoryApiReader()` is called. Hence, the auto-generated root needs to be re-referenced every time the API reader is called.
 <br><sub> Returns Pandas dataframe containing all measurement types in the API.
 
 
 ## ```get_measure_df(mt_df)```
-### Fetches measurements from both annnex readers' `measure_tree`. Requires the returned dataframe from `get_measure_type_df` as parameter `mt_df`.
+### Fetches measurements from both annex readers' `measure_tree`. Requires the returned dataframe from `get_measure_type_df` as parameter `mt_df`.
 
 <br> **Note:** Due to repeating measurement names with different IDs based on annex, added "AnnexID" column to help indicate which measurement came from which annex reader.
 <br><sub> Returns Pandas dataframe containing all measurements in the API.
