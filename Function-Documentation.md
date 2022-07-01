@@ -1,5 +1,5 @@
 ## ```get_unit_df()``` 
-### Fetches all units from both annex and non-annex readers of the API..
+### Fetches all units from both annex and non-annex readers of the API.
 
 <br><sub>Returns Pandas dataframe containing all units from the API.
 
